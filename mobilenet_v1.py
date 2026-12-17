@@ -9,16 +9,18 @@ Original file is located at
 
 !pip install roboflow pyyaml -q
 
+import os
 from roboflow import Roboflow
-rf = Roboflow(api_key="aWbrB4OYMvPn8LqQOOjr")
+rf = Roboflow(api_key=os.environ["ROBOFLOW_API_KEY"])  # 키는 환경 변수로 설정
 project = rf.workspace("s-workspace-dfaog").project("capstone-voerw")
 version = project.version(1)
 dataset = version.download("yolov8")
 
 !pip install roboflow pyyaml -q
 
+import os
 from roboflow import Roboflow
-rf = Roboflow(api_key="aWbrB4OYMvPn8LqQOOjr")
+rf = Roboflow(api_key=os.environ["ROBOFLOW_API_KEY"])  # 키는 환경 변수로 설정
 project = rf.workspace("s-workspace-dfaog").project("capstone-voerw")
 version = project.version(1)
 dataset = version.download("yolov8")
